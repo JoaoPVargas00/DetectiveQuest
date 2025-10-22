@@ -4,7 +4,7 @@ Este projeto é uma implementação em C de um sistema de mapa para o jogo fict�
 Sobre o Desafio
 A Enigma Studios, desenvolvedora de jogos voltados para o ensino de lógica e programação, está desenvolvendo um novo título chamado Detective Quest, um jogo eletrônico em que o jogador precisa explorar uma mansão para encontrar o culpado.
 
-Como desenvolvedor(a) técnico(a), fui responsável por implementar o sistema que controla o mapa da mansão, representado por uma árvore binária. O trabalho foi garantir que o mapa seja criado com exatidão e que permita ao jogador explorá-lo a partir do Hall de entrada, escolhendo entre os caminhos à esquerda ou à direita em cada sala.
+Como desenvolvedor técnico, fui responsável por implementar o sistema que controla o mapa da mansão, representado por uma árvore binária. O trabalho foi garantir que o mapa seja criado com exatidão e que permita ao jogador explorá-lo a partir do Hall de entrada, escolhendo entre os caminhos à esquerda ou à direita em cada sala.
 
 Funcionalidades
 Mapa como Árvore Binária: A estrutura da mansão é representada usando uma árvore binária, onde cada cômodo é um nó.
