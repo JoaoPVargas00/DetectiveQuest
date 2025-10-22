@@ -1,9 +1,3 @@
-Ótima ideia. Um bom README é essencial para qualquer projeto no GitHub. Ele explica o que o projeto faz, por que ele existe e como usá-lo.
-
-Aqui está uma sugestão de README.md completa, escrita em Markdown, que você pode copiar e colar.
-
-Instrução: Salve este conteúdo abaixo em um arquivo chamado exatamente README.md na pasta raiz do seu projeto no GitHub.
-
 Detective Quest - Simulação de Mapa da Mansão
 Este projeto é uma implementação em C de um sistema de mapa para o jogo fictício "Detective Quest". Ele utiliza uma Árvore Binária para representar a estrutura de uma mansão, permitindo que o jogador explore os cômodos de forma interativa a partir do Hall de Entrada.
 
